@@ -1,6 +1,6 @@
 ### Airon Guimarães · Estudante de Aplicações Móveis
 
-🔭 Procuro estágio em desenvolvimento mobile
+
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
